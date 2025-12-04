@@ -1,1 +1,1 @@
-"# Pythagorean-Expectation-Adjuster" 
+Pythagorean-Expectation-Adjuster
